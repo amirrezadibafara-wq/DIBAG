@@ -43,7 +43,7 @@ html:not(.dibag-boot) #dibagBootSplash{opacity:0;visibility:hidden;pointer-event
 @media(prefers-reduced-motion:reduce){.dibag-story-panel,.dibag-story-panel *{animation:none!important;transition:none!important;opacity:1!important;transform:none!important}}
 </style>
 <script>document.documentElement.classList.add('dibag-boot');</script>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com data:; img-src 'self' data: blob: https:; media-src 'self' blob: https:; frame-src https://docs.google.com; connect-src 'self' https:; object-src 'none; base-uri 'self'; form-action 'self' https://docs.google.com; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com data:; img-src 'self' data: blob: https:; media-src 'self' blob: https:; frame-src https://docs.google.com; connect-src 'self'; object-src 'none; base-uri 'self'; form-action 'self' https://docs.google.com; upgrade-insecure-requests">
 <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
 <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
 <meta charset="utf-8">
@@ -419,35 +419,6 @@ h3{font-weight:750;line-height:1.65}
 <meta content="yes" name="apple-mobile-web-app-capable">
 <meta content="DIBAG" name="apple-mobile-web-app-title">
 
-<style id="dibag-ai-integrated-style">
-/* DIBAG AI integrated module — isolated additions */
-#dibag-ai-launch{position:fixed;right:24px;bottom:104px;z-index:9998;border:1px solid #a4dfff70;border-radius:22px;padding:11px 16px;color:#071322;font:800 13px Vazirmatn,sans-serif;background:linear-gradient(145deg,#d5f7ff 0%,#6ad7ff 38%,#688bff 72%,#c4a7ff);box-shadow:0 14px 38px #278eff55,0 0 0 5px #5cb8ff12,inset 0 1px 0 #ffffffc9;cursor:pointer;display:flex;gap:9px;align-items:center;transform:perspective(500px) rotateY(-8deg);transition:transform .28s,box-shadow .28s;animation:dibagOrbFloat 4.2s ease-in-out infinite}
-#dibag-ai-launch:before{content:"";position:absolute;inset:2px;border-radius:18px;border:1px solid #ffffff8a;pointer-events:none}
-#dibag-ai-launch i{font-size:17px;filter:drop-shadow(0 2px 2px #2451a877);animation:dibagBrainShift 3.5s ease-in-out infinite}
-#dibag-ai-launch:hover{transform:perspective(500px) rotateY(8deg) translateY(-4px) scale(1.04);box-shadow:0 18px 45px #278eff75,0 0 24px #6ddaff40,inset 0 1px 0 #ffffff}
-@keyframes dibagOrbFloat{0%,100%{translate:0 0}50%{translate:0 -5px}}
-@keyframes dibagBrainShift{0%,100%{transform:rotate(0) scale(1)}25%{transform:rotate(-12deg) scale(1.08)}50%{transform:rotate(12deg) scale(1.13)}75%{transform:rotate(-6deg) scale(1.05)}}
-#dibag-ai-overlay{position:fixed;inset:0;z-index:9999;display:none;background:linear-gradient(120deg,#02050b35,#03081766);backdrop-filter:blur(3px);align-items:flex-end;justify-content:flex-end;padding:24px 24px 104px}
-#dibag-ai-overlay.open{display:flex}
-#dibag-ai-panel{width:min(510px,calc(100vw - 32px));height:min(690px,calc(100dvh - 150px));background:radial-gradient(ellipse at 0% 0%,#27559b35,transparent 45%),linear-gradient(145deg,#111d30,#060b15);border:1px solid #91caff55;border-radius:26px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 30px 100px #0009,0 0 40px #3c96ff18;color:#eff6ff;font-family:Vazirmatn,sans-serif;animation:dibagAiPop .32s cubic-bezier(.2,.8,.2,1) both}
-@keyframes dibagAiPop{from{opacity:0;transform:translate(28px,24px) scale(.92) rotateY(-12deg)}to{opacity:1;transform:none}}
-#dibag-ai-panel *{box-sizing:border-box}
-#dibag-ai-head{display:flex;align-items:center;justify-content:space-between;padding:15px 18px;border-bottom:1px solid #ffffff12;background:#121d2c}
-#dibag-ai-head h3{margin:0;font-size:17px} #dibag-ai-head small{display:block;color:#94a9c6;font-size:11px;margin-top:3px}
-.dibag-ai-btn{border:1px solid #ffffff16;background:#1b2b40;color:#dcecff;border-radius:12px;padding:10px 13px;cursor:pointer;font-family:inherit}
-#dibag-ai-messages{flex:1;overflow:auto;padding:18px 14px;display:flex;flex-direction:column;gap:12px}
-.dibag-ai-msg{max-width:88%;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.9;padding:12px 15px;border:1px solid #ffffff12;border-radius:16px;background:#121b28;font-size:13px}
-.dibag-ai-msg.user{align-self:flex-end;background:#18304a;border-color:#4e9fff30}
-#dibag-ai-inputbar{display:flex;gap:9px;padding:12px;border-top:1px solid #ffffff12;background:#0c1420}
-#dibag-ai-input{flex:1;min-width:0;max-height:140px;resize:vertical;border-radius:13px;border:1px solid #283b53;background:#060b13;color:white;padding:12px;font:13px Vazirmatn,sans-serif;outline:none}
-#dibag-ai-settings-modal{position:absolute;inset:0;background:#0008;display:none;align-items:center;justify-content:center;padding:14px}
-#dibag-ai-settings-modal.open{display:flex}
-#dibag-ai-settings-box{width:min(430px,100%);padding:22px;background:#111b29;border:1px solid #344a65;border-radius:20px;box-shadow:0 20px 80px #0009}
-#dibag-ai-settings-box h3{margin:0 0 12px} #dibag-ai-settings-box p{color:#a6b7cc;font-size:12px;line-height:1.9}
-.dibag-ai-field{width:100%;margin:7px 0;padding:12px;border-radius:11px;background:#070d16;border:1px solid #2b3b50;color:white;font:13px Vazirmatn,sans-serif;direction:ltr}
-.dibag-ai-actions{display:flex;gap:8px;margin-top:12px}.dibag-ai-actions>*{flex:1}
-@media(max-width:600px){#dibag-ai-launch{right:14px;bottom:96px;padding:10px 13px;border-radius:19px}#dibag-ai-overlay{padding:12px 12px 98px}#dibag-ai-panel{width:100%;height:min(680px,calc(100dvh - 118px));border-radius:21px}#dibag-ai-messages{padding:12px 9px}.dibag-ai-msg{max-width:94%}}
-</style>
 </head>
 <body>
 <div aria-hidden="true" aria-live="polite" class="portfolio-loader" id="portfolioLoader" role="status">
@@ -462,7 +433,7 @@ h3{font-weight:750;line-height:1.65}
 <div class="portfolio-progress"><i></i></div>
 </div>
 </div>
-<div aria-hidden="true" id="scrollProgress" style="transform: scaleX(1.0024);"></div>
+<div aria-hidden="true" id="scrollProgress" style="transform: scaleX(0);"></div>
 <header>
 <div class="nav">
 <div class="brand" aria-label="DIBAG"><span class="brand-mark">D</span><span>DIBAG<span style="color:#8d95a4">.</span></span></div>
@@ -673,7 +644,7 @@ h3{font-weight:750;line-height:1.65}
 </main>
 <footer><span>© DIBAG NEXORA</span><span>طراحی تخصصی کد HTML</span><strong style="letter-spacing:2px;color:#e1e4eb">Created by DIBAG</strong><span class="footer-signature">DIBAG / HTML CODE</span></footer>
 <div aria-live="polite" class="toast" id="toast" role="status">فرم تأیید شد؛ در حال انتقال به صفحه ایجاد سفارش…</div>
-<button aria-label="بازگشت به بالای صفحه" class="visible" id="backTop" title="بازگشت به بالا"><i class="fa-solid fa-arrow-up"></i></button>
+<button aria-label="بازگشت به بالای صفحه" class="" id="backTop" title="بازگشت به بالا"><i class="fa-solid fa-arrow-up"></i></button>
 <script>
 
 const pages=[...document.querySelectorAll('.page')];
@@ -947,7 +918,18 @@ document.querySelectorAll('.card').forEach(card=>{
 
 </script>
 <section dir="rtl" id="dibag-video-section" class="dibag-construction">
-  
+  <div class="construction-stage">
+    <div class="construction-kicker">DIBAG · FUTURE LAB</div>
+    <div class="chain chain-left" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="chain chain-right" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="lock-emblem" aria-hidden="true"><svg viewBox="0 0 100 100" fill="none"><path d="M28 43V31a22 22 0 0 1 44 0v12" stroke="currentColor" stroke-width="8" stroke-linecap="round"></path><rect x="19" y="41" width="62" height="48" rx="13" fill="url(#lockMetal)" stroke="#d9e9ff" stroke-opacity=".7" stroke-width="1.5"></rect><circle cx="50" cy="61" r="7" fill="#10192a"></circle><path d="M50 66v10" stroke="#10192a" stroke-width="5" stroke-linecap="round"></path><defs><linearGradient id="lockMetal" x1="20" y1="40" x2="80" y2="92" gradientUnits="userSpaceOnUse"><stop stop-color="#d8e5f8"></stop><stop offset=".48" stop-color="#8297b4"></stop><stop offset="1" stop-color="#35445d"></stop></linearGradient></defs></svg></div>
+    <div class="construction-title">UNDER <span>CONSTRUCTION</span></div>
+    <h2>هوش مصنوعی دیباگ</h2>
+    <p>در حال ساخت؛ به‌زودی آماده می‌شود</p>
+    <div class="construction-progress"><i></i></div>
+    <div class="construction-foot"><span class="status-dot"></span> در حال توسعه <b>·</b> CREATED BY DIBAG</div>
+    <div class="metal-sheen" aria-hidden="true"></div>
+  </div>
 </section>
 <style>
 .dibag-construction{padding:56px 16px 64px;direction:rtl;text-align:center;color:#eef5ff;font-family:inherit}
@@ -1481,41 +1463,4 @@ footer strong{color:#d8efff;letter-spacing:1.2px;text-shadow:0 0 18px #6bbaff3d}
 })();
 </script>
 <!-- Made by DIBAG -->
-
-<!-- Integrated DIBAG AI (additive module) -->
-<button id="dibag-ai-launch" type="button" onclick="dibagAI_open()"><i class="fa-solid fa-brain"></i> DIBAG AI</button>
-<div id="dibag-ai-overlay" aria-modal="true" role="dialog" aria-label="DIBAG AI" class="">
- <section id="dibag-ai-panel">
-  <header id="dibag-ai-head"><div><h3><i class="fa-solid fa-brain"></i> DIBAG AI</h3><small>AI ASSISTANT · INTELLIGENCE</small></div><div style="display:flex;gap:8px"><button class="dibag-ai-btn" onclick="dibagAI_newChat()" title="گفتگوی تازه"><i class="fa-solid fa-plus"></i></button><button class="dibag-ai-btn" onclick="dibagAI_openSettings()" title="تنظیمات"><i class="fa-solid fa-gear"></i></button><button class="dibag-ai-btn" onclick="dibagAI_close()" title="بستن"><i class="fa-solid fa-xmark"></i></button></div></header>
-  <div id="dibag-ai-messages"><div class="dibag-ai-msg">گفتگوی جدید شروع شد. چه چیزی می‌خواهی بررسی کنیم؟</div><div class="dibag-ai-msg user">سلام دیباگ</div><div class="dibag-ai-msg ">سلام! خوش اومدی 😊 چطور می‌تونم کمکت کنم؟</div></div>
-  <div id="dibag-ai-inputbar"><textarea id="dibag-ai-input" rows="2" placeholder="پیامت رو بنویس..." onkeydown="dibagAI_key(event)"></textarea><button class="dibag-ai-btn" id="dibag-ai-send" onclick="dibagAI_send()"><i class="fa-solid fa-arrow-up"></i> ارسال</button></div>
- </section>
- <div id="dibag-ai-settings-modal"><div id="dibag-ai-settings-box"><h3><i class="fa-solid fa-lock"></i> ورود به تنظیمات AI</h3><p>برای تنظیمات، رمز را وارد کنید.</p><input class="dibag-ai-field" id="dibag-ai-password" type="password" autocomplete="off" placeholder="رمز تنظیمات"><div class="dibag-ai-actions"><button class="dibag-ai-btn" onclick="dibagAI_settingsClose()">انصراف</button><button class="dibag-ai-btn" onclick="dibagAI_verify()">ادامه</button></div><div id="dibag-ai-api-fields" style="display:none"><p>آدرس اتصال API را در این قسمت وارد کنید. کلید API را در فایل عمومی قرار ندهید.</p><input class="dibag-ai-field" id="dibag-ai-url" type="url" placeholder="آدرس API را اینجا وارد کنید (https://...)" autocomplete="url"><input class="dibag-ai-field" id="sk-6UPwFnuMsnwzJPwVPPlByYS8Z95ynwjgoNrpHHl9SX1oDP12" type="password" placeholder="کلید API (در صورت نیاز سرویس)" autocomplete="off"><div class="dibag-ai-actions"><button class="dibag-ai-btn" onclick="dibagAI_settingsClose()">بستن</button><button class="dibag-ai-btn" onclick="dibagAI_saveSettings()">ذخیره تنظیمات</button></div></div></div></div>
-</div>
-<script id="dibag-ai-integrated-script">
-(()=>{
- const SETTINGS_PASS_SHA256='77e44339f21ba987793fa1538b6fa2724b7a40697bd7eb871db0e2b920099cb0', MODEL_NAME='gpt-6-luna';
- let endpoint=localStorage.getItem('dibag_ai_api_endpoint')||'https://api.gapgpt.ir/v1/chat/completions';
- let apiKey=localStorage.getItem('sk-6UPwFnuMsnwzJPwVPP1ByYS8Z95ynwJgOnrPHH19SX10P12')||'';
- let convo=JSON.parse(localStorage.getItem('dibag_ai_chat_history')||'[]'); let sending=false;
- const overlay=()=>document.getElementById('dibag-ai-overlay'), msgs=()=>document.getElementById('dibag-ai-messages');
- function add(text,role='assistant'){const m=document.createElement('div');m.className='dibag-ai-msg '+(role==='user'?'user':'');m.textContent=text;msgs().appendChild(m);msgs().scrollTop=msgs().scrollHeight;}
- function save(){localStorage.setItem('dibag_ai_chat_history',JSON.stringify(convo));}
- window.dibagAI_open=()=>{overlay().classList.add('open');document.getElementById('dibag-ai-input').focus();};
- window.dibagAI_close=()=>overlay().classList.remove('open');
- window.dibagAI_newChat=()=>{convo=[];save();msgs().innerHTML='<div class="dibag-ai-msg">گفتگوی جدید شروع شد. چه چیزی می‌خواهی بررسی کنیم؟</div>';};
- window.dibagAI_openSettings=()=>{document.getElementById('dibag-ai-password').value='';document.getElementById('dibag-ai-api-fields').style.display='none';document.getElementById('dibag-ai-settings-modal').classList.add('open');};
- window.dibagAI_settingsClose=()=>document.getElementById('dibag-ai-settings-modal').classList.remove('open');
- window.dibagAI_verify=async()=>{const entered=document.getElementById('dibag-ai-password').value;const digest=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(entered));const hash=[...new Uint8Array(digest)].map(b=>b.toString(16).padStart(2,'0')).join('');if(hash!==SETTINGS_PASS_SHA256){alert('رمز نادرست است.');return;}document.getElementById('dibag-ai-api-fields').style.display='block';document.getElementById('dibag-ai-url').value=endpoint;document.getElementById('dibag-ai-key').value=apiKey;};
- window.dibagAI_saveSettings=()=>{const url=document.getElementById('dibag-ai-url').value.trim();const k=document.getElementById('dibag-ai-key').value.trim();if(!url){alert('آدرس API را وارد کنید.');return;}try{const parsed=new URL(url);if(parsed.protocol!=='https:'&&parsed.protocol!=='http:'){alert('آدرس واردشده معتبر نیست.');return;}}catch{alert('آدرس واردشده معتبر نیست.');return;}endpoint=url;apiKey=k;localStorage.setItem('dibag_ai_api_endpoint',endpoint);localStorage.setItem('sk-6UPwFnuMsnwzJPwVPP1ByYS8Z95ynwJgOnrPHH19SX10P12',apiKey);window.dibagAI_settingsClose();alert('آدرس و تنظیمات در همین مرورگر ذخیره شد.');};
- window.dibagAI_key=e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();window.dibagAI_send();}};
- window.dibagAI_send=async()=>{const box=document.getElementById('dibag-ai-input'),text=box.value.trim();if(!text||sending)return;if(!endpoint||!apiKey){add('اتصال کامل نیست؛ آدرس API و کلید موردنیاز سرویس را در تنظیمات وارد کنید.');return;}box.value='';add(text,'user');convo.push({role:'user',content:text});save();sending=true;const btn=document.getElementById('dibag-ai-send');btn.disabled=true;const wait=document.createElement('div');wait.className='dibag-ai-msg';wait.textContent='در حال دریافت پاسخ...';msgs().appendChild(wait);
- try{const res=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json','Authorization':'Bearer '+apiKey},body:JSON.stringify({model:MODEL_NAME,messages:[{role:'system',content:'تو DIBAG AI هستی؛ یک دستیار مفید، دقیق، خوش‌برخورد و فارسی‌زبان. پاسخ‌ها را واضح، کاربردی و متناسب با سؤال کاربر بنویس.'},...convo]})});const data=await res.json();if(!res.ok)throw new Error(data.error?.message||data.message||'خطا در ارتباط با API');const answer=data.choices?.[0]?.message?.content;if(!answer)throw new Error('پاسخی دریافت نشد.');convo.push({role:'assistant',content:answer});save();wait.remove();add(answer);}
- catch(err){wait.remove();add('خطا در اتصال: '+err.message);convo.pop();save();}finally{sending=false;btn.disabled=false;box.focus();}};
- overlay().addEventListener('click',e=>{if(e.target===overlay())window.dibagAI_close();});document.getElementById('dibag-ai-settings-modal').addEventListener('click',e=>{if(e.target===e.currentTarget)window.dibagAI_settingsClose();});
- if(convo.length){msgs().innerHTML='';convo.forEach(x=>{if(x&&typeof x.content==='string'&&(x.role==='user'||x.role==='assistant'))add(x.content,x.role);});}
-})();
-</script>
-<!-- English: Built by DIBAG -->
-
 </body></html>
